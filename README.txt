@@ -2,6 +2,8 @@ Solver for edge-matching puzzles
 Using classical methods and D-Wave quantum annealing.
 Written by Shahar Seifer, Weizmann Intitute of Science, 2024-2025.
 
+Described in Seifer, "A Pipeline for Solving Edge-Matching Puzzles and Their Implications for Protein Folding", https://doi.org/10.64898/2026.05.23.727379.
+
 Installation and running in Windows
 1. Unzip the archieve.
 2. Define Environment variables (Windows-> System-> About-> Advanced System Settings): Ocean and Graph2seq according to the corresponding folders.
